@@ -27,7 +27,7 @@ python -m deepxde.backend.set_default_backend pytorch
 
 ## Run
 
-1. Download the notebook, `x.dat`, and `y.dat` into the same directory.
+1. Download `x.dat` and `y.dat` from the repository's releases/tag/v1.0, and place them in the same directory as the notebook.
 2. Open the notebook and select the configured Python environment. Use the notebook directory as the working directory.
 3. Run the cells from top to bottom. With the supplied data files, leave the optional data-generation cell commented out.
 4. The notebook trains the DeepONet, runs the simulations, and saves PDF figures in the working directory. The final cell reports kernel computation times and speedup ratios.
